@@ -12,7 +12,7 @@
         "icon": "server",
         "color": "terminal.ansiBrightGreen",
         "commands": [
-          ".venv/Scripts/activate;cd app; python manage.py runserver;"
+          ".venv/Scripts/activate;cd src; python manage.py runserver;"
         ],
         "focus": true
       },
@@ -22,7 +22,7 @@
         "icon": "code",
         "color": "terminal.ansiBlue",
         "commands": [
-          ".venv/Scripts/activate;cd app; cls;"
+          ".venv/Scripts/activate;cd src; cls;"
         ],
         "focus": false
       }
