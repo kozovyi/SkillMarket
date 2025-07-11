@@ -9,7 +9,7 @@ class SkillSerializer(serializers.ModelSerializer):
         managed = True
         verbose_name = 'Skill'
         verbose_name_plural = 'Skills'
-        fields = ['name','description','category','price']
+        fields = '__all__'
 
 class CategorySerializer(serializers.ModelSerializer):
     class Meta:

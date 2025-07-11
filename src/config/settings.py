@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     
     'rest_framework',
+    'drf_dark_theme',
 
     'modules.skill',
     'modules.order',
@@ -136,6 +137,7 @@ AUTH_USER_MODEL = 'user.User'
 REST_FRAMEWORK = {
     'DEFAULT_RENDERER_CLASSES': [
         'rest_framework.renderers.JSONRenderer',
+        'drf_dark_theme.renderers.StellarBrowsableAPIRenderer',
         'rest_framework.renderers.BrowsableAPIRenderer',
     ],
 }

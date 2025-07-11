@@ -1,12 +1,14 @@
 from django.shortcuts import render
 from rest_framework.viewsets import ModelViewSet
 
-from modules.user.serializer import UserSerializer
+from modules.user.serializer import RegisterUserSerializer
 from modules.user.models import User
 
 # Create your views here.
 
-class UserViewSet(ModelViewSet):
+class UserRegisterViewSet(ModelViewSet):
     queryset = User.objects.all()
-    serializer_class = UserSerializer
+    serializer_class = RegisterUserSerializer
+
+
 
