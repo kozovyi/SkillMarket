@@ -4,12 +4,15 @@ from modules.skill.models import Skill
 from modules.skill.models import Category
 
 class SkillSerializer(serializers.ModelSerializer):
+    category_name = serializers.CharField(source='category.name', read_only=True)
+
     class Meta:
         model = Skill
         managed = True
         verbose_name = 'Skill'
         verbose_name_plural = 'Skills'
-        fields = '__all__'
+        fields = ['id', 'name', 'price', 'category_name']
+        depth = 0
 
 class CategorySerializer(serializers.ModelSerializer):
     class Meta:

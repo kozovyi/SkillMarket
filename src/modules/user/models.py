@@ -9,6 +9,7 @@ class UserManager(BaseUserManager):
         """
         Create and save a user with the given email and password.
         """
+        
         if not email:
             raise ValueError(_("The Email must be set"))
         email = self.normalize_email(email)

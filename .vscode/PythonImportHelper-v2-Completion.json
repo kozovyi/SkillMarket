@@ -60,6 +60,55 @@
         "documentation": {}
     },
     {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "django_filters",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django_filters",
+        "description": "django_filters",
+        "detail": "django_filters",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenRefreshView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenVerifyView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairView",
+        "importPath": "rest_framework_simplejwt.views",
+        "description": "rest_framework_simplejwt.views",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.views",
+        "documentation": {}
+    },
+    {
         "label": "admin",
         "importPath": "django.contrib",
         "description": "django.contrib",
@@ -124,7 +173,7 @@
         "documentation": {}
     },
     {
-        "label": "serializers",
+        "label": "permissions",
         "importPath": "rest_framework",
         "description": "rest_framework",
         "isExtraImport": true,
@@ -140,7 +189,71 @@
         "documentation": {}
     },
     {
-        "label": "UserViewSet",
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "debug_toolbar_urls",
+        "importPath": "debug_toolbar.toolbar",
+        "description": "debug_toolbar.toolbar",
+        "isExtraImport": true,
+        "detail": "debug_toolbar.toolbar",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegisterView",
+        "importPath": "modules.user.views",
+        "description": "modules.user.views",
+        "isExtraImport": true,
+        "detail": "modules.user.views",
+        "documentation": {}
+    },
+    {
+        "label": "CustomTokenObtainPairView",
+        "importPath": "modules.user.views",
+        "description": "modules.user.views",
+        "isExtraImport": true,
+        "detail": "modules.user.views",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegisterView",
         "importPath": "modules.user.views",
         "description": "modules.user.views",
         "isExtraImport": true,
@@ -276,6 +389,22 @@
         "documentation": {}
     },
     {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
         "label": "django.db.models.deletion",
         "kind": 6,
         "isExtraImport": true,
@@ -285,11 +414,43 @@
         "documentation": {}
     },
     {
-        "label": "settings",
-        "importPath": "django.conf",
-        "description": "django.conf",
+        "label": "ModelAdmin",
+        "importPath": "unfold.admin",
+        "description": "unfold.admin",
         "isExtraImport": true,
-        "detail": "django.conf",
+        "detail": "unfold.admin",
+        "documentation": {}
+    },
+    {
+        "label": "ModelAdmin",
+        "importPath": "unfold.admin",
+        "description": "unfold.admin",
+        "isExtraImport": true,
+        "detail": "unfold.admin",
+        "documentation": {}
+    },
+    {
+        "label": "Order",
+        "importPath": "modules.order.models",
+        "description": "modules.order.models",
+        "isExtraImport": true,
+        "detail": "modules.order.models",
+        "documentation": {}
+    },
+    {
+        "label": "Order",
+        "importPath": "modules.order.models",
+        "description": "modules.order.models",
+        "isExtraImport": true,
+        "detail": "modules.order.models",
+        "documentation": {}
+    },
+    {
+        "label": "Order",
+        "importPath": "modules.order.models",
+        "description": "modules.order.models",
+        "isExtraImport": true,
+        "detail": "modules.order.models",
         "documentation": {}
     },
     {
@@ -326,6 +487,38 @@
     },
     {
         "label": "Skill",
+        "importPath": "modules.skill.models",
+        "description": "modules.skill.models",
+        "isExtraImport": true,
+        "detail": "modules.skill.models",
+        "documentation": {}
+    },
+    {
+        "label": "Category",
+        "importPath": "modules.skill.models",
+        "description": "modules.skill.models",
+        "isExtraImport": true,
+        "detail": "modules.skill.models",
+        "documentation": {}
+    },
+    {
+        "label": "Skill",
+        "importPath": "modules.skill.models",
+        "description": "modules.skill.models",
+        "isExtraImport": true,
+        "detail": "modules.skill.models",
+        "documentation": {}
+    },
+    {
+        "label": "Skill",
+        "importPath": "modules.skill.models",
+        "description": "modules.skill.models",
+        "isExtraImport": true,
+        "detail": "modules.skill.models",
+        "documentation": {}
+    },
+    {
+        "label": "Category",
         "importPath": "modules.skill.models",
         "description": "modules.skill.models",
         "isExtraImport": true,
@@ -373,22 +566,6 @@
         "documentation": {}
     },
     {
-        "label": "Order",
-        "importPath": "modules.order.models",
-        "description": "modules.order.models",
-        "isExtraImport": true,
-        "detail": "modules.order.models",
-        "documentation": {}
-    },
-    {
-        "label": "Order",
-        "importPath": "modules.order.models",
-        "description": "modules.order.models",
-        "isExtraImport": true,
-        "detail": "modules.order.models",
-        "documentation": {}
-    },
-    {
         "label": "TestCase",
         "importPath": "django.test",
         "description": "django.test",
@@ -454,6 +631,14 @@
     },
     {
         "label": "ModelViewSet",
+        "importPath": "rest_framework.viewsets",
+        "description": "rest_framework.viewsets",
+        "isExtraImport": true,
+        "detail": "rest_framework.viewsets",
+        "documentation": {}
+    },
+    {
+        "label": "generics",
         "importPath": "rest_framework.viewsets",
         "description": "rest_framework.viewsets",
         "isExtraImport": true,
@@ -469,6 +654,30 @@
         "documentation": {}
     },
     {
+        "label": "IsAdminOrReadOnly",
+        "importPath": "modules.skill.permission",
+        "description": "modules.skill.permission",
+        "isExtraImport": true,
+        "detail": "modules.skill.permission",
+        "documentation": {}
+    },
+    {
+        "label": "IsAdminOrReadOnly",
+        "importPath": "modules.skill.permission",
+        "description": "modules.skill.permission",
+        "isExtraImport": true,
+        "detail": "modules.skill.permission",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "modules.user.models",
+        "description": "modules.user.models",
+        "isExtraImport": true,
+        "detail": "modules.user.models",
+        "documentation": {}
+    },
+    {
         "label": "User",
         "importPath": "modules.user.models",
         "description": "modules.user.models",
@@ -490,6 +699,78 @@
         "description": "modules.user.models",
         "isExtraImport": true,
         "detail": "modules.user.models",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "modules.user.models",
+        "description": "modules.user.models",
+        "isExtraImport": true,
+        "detail": "modules.user.models",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "importPath": "modules.user.models",
+        "description": "modules.user.models",
+        "isExtraImport": true,
+        "detail": "modules.user.models",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAdminUser",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAdminUser",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "AllowAny",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "DjangoFilterBackend",
+        "importPath": "django_filters.rest_framework",
+        "description": "django_filters.rest_framework",
+        "isExtraImport": true,
+        "detail": "django_filters.rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "SearchFilter",
+        "importPath": "rest_framework.filters",
+        "description": "rest_framework.filters",
+        "isExtraImport": true,
+        "detail": "rest_framework.filters",
+        "documentation": {}
+    },
+    {
+        "label": "OrderingFilter",
+        "importPath": "rest_framework.filters",
+        "description": "rest_framework.filters",
+        "isExtraImport": true,
+        "detail": "rest_framework.filters",
         "documentation": {}
     },
     {
@@ -509,6 +790,14 @@
         "documentation": {}
     },
     {
+        "label": "SkillFilter",
+        "importPath": "modules.skill.filters",
+        "description": "modules.skill.filters",
+        "isExtraImport": true,
+        "detail": "modules.skill.filters",
+        "documentation": {}
+    },
+    {
         "label": "django.contrib.auth.validators",
         "kind": 6,
         "isExtraImport": true,
@@ -524,6 +813,22 @@
         "importPath": "django.utils.timezone",
         "description": "django.utils.timezone",
         "detail": "django.utils.timezone",
+        "documentation": {}
+    },
+    {
+        "label": "APIException",
+        "importPath": "rest_framework.exceptions",
+        "description": "rest_framework.exceptions",
+        "isExtraImport": true,
+        "detail": "rest_framework.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "exception_handler",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
         "documentation": {}
     },
     {
@@ -551,11 +856,203 @@
         "documentation": {}
     },
     {
-        "label": "UserSerializer",
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "cast",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Type",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generic",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TypeVar",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "UserNotFound",
+        "importPath": "modules.user.exception",
+        "description": "modules.user.exception",
+        "isExtraImport": true,
+        "detail": "modules.user.exception",
+        "documentation": {}
+    },
+    {
+        "label": "BaseRepository",
+        "importPath": "utils.base_repository",
+        "description": "utils.base_repository",
+        "isExtraImport": true,
+        "detail": "utils.base_repository",
+        "documentation": {}
+    },
+    {
+        "label": "BaseRepository",
+        "importPath": "utils.base_repository",
+        "description": "utils.base_repository",
+        "isExtraImport": true,
+        "detail": "utils.base_repository",
+        "documentation": {}
+    },
+    {
+        "label": "UserService",
+        "importPath": "modules.user.service",
+        "description": "modules.user.service",
+        "isExtraImport": true,
+        "detail": "modules.user.service",
+        "documentation": {}
+    },
+    {
+        "label": "UserService",
+        "importPath": "modules.user.service",
+        "description": "modules.user.service",
+        "isExtraImport": true,
+        "detail": "modules.user.service",
+        "documentation": {}
+    },
+    {
+        "label": "UserRepository",
+        "importPath": "modules.user.repository",
+        "description": "modules.user.repository",
+        "isExtraImport": true,
+        "detail": "modules.user.repository",
+        "documentation": {}
+    },
+    {
+        "label": "UserRepository",
+        "importPath": "modules.user.repository",
+        "description": "modules.user.repository",
+        "isExtraImport": true,
+        "detail": "modules.user.repository",
+        "documentation": {}
+    },
+    {
+        "label": "UserRepository",
+        "importPath": "modules.user.repository",
+        "description": "modules.user.repository",
+        "isExtraImport": true,
+        "detail": "modules.user.repository",
+        "documentation": {}
+    },
+    {
+        "label": "BaseSerializer",
+        "importPath": "utils.base_serializer",
+        "description": "utils.base_serializer",
+        "isExtraImport": true,
+        "detail": "utils.base_serializer",
+        "documentation": {}
+    },
+    {
+        "label": "BaseService",
+        "importPath": "utils.base_service",
+        "description": "utils.base_service",
+        "isExtraImport": true,
+        "detail": "utils.base_service",
+        "documentation": {}
+    },
+    {
+        "label": "TokenObtainPairSerializer",
+        "importPath": "rest_framework_simplejwt.serializers",
+        "description": "rest_framework_simplejwt.serializers",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "TokenError",
+        "importPath": "rest_framework_simplejwt.exceptions",
+        "description": "rest_framework_simplejwt.exceptions",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "InvalidToken",
+        "importPath": "rest_framework_simplejwt.exceptions",
+        "description": "rest_framework_simplejwt.exceptions",
+        "isExtraImport": true,
+        "detail": "rest_framework_simplejwt.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegisterSerializer",
         "importPath": "modules.user.serializer",
         "description": "modules.user.serializer",
         "isExtraImport": true,
         "detail": "modules.user.serializer",
+        "documentation": {}
+    },
+    {
+        "label": "UserProfileSerializer",
+        "importPath": "modules.user.serializer",
+        "description": "modules.user.serializer",
+        "isExtraImport": true,
+        "detail": "modules.user.serializer",
+        "documentation": {}
+    },
+    {
+        "label": "BaseView",
+        "importPath": "utils.base_view",
+        "description": "utils.base_view",
+        "isExtraImport": true,
+        "detail": "utils.base_view",
+        "documentation": {}
+    },
+    {
+        "label": "ObjectDoesNotExist",
+        "importPath": "django.core.exceptions",
+        "description": "django.core.exceptions",
+        "isExtraImport": true,
+        "detail": "django.core.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "GenericAPIView",
+        "importPath": "rest_framework.generics",
+        "description": "rest_framework.generics",
+        "isExtraImport": true,
+        "detail": "rest_framework.generics",
         "documentation": {}
     },
     {
@@ -662,7 +1159,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "SECRET_KEY = 'django-insecure-eevc$f$vmm8^n1%xtcm!jvc3uvb!%ixwd*5x^ee+j302lh1!-)'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "peekOfCode": "SECRET_KEY = 'django-insecure-eevc$f$vmm8^n1%xtcm!jvc3uvb!%ixwd*5x^ee+j302lh1!-)'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django_extensions',\n    'unfold',  # before django.contrib.admin\n    'django.contrib.admin',\n    'django.contrib.auth',",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -671,7 +1168,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django_extensions',\n    'unfold',  # before django.contrib.admin\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -680,7 +1177,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "ALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'rest_framework',",
+        "peekOfCode": "ALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django_extensions',\n    'unfold',  # before django.contrib.admin\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -689,7 +1186,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "INSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    'rest_framework',\n    'modules.skill',\n    'modules.order',",
+        "peekOfCode": "INSTALLED_APPS = [\n    'django_extensions',\n    'unfold',  # before django.contrib.admin\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    #config",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -698,7 +1195,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]\nROOT_URLCONF = 'config.urls'",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n    'debug_toolbar.middleware.DebugToolbarMiddleware',\n]",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -707,7 +1204,16 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "ROOT_URLCONF = 'config.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "peekOfCode": "ROOT_URLCONF = 'config.urls'\nINTERNAL_IPS = [\n    \"127.0.0.1\",\n]\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {",
+        "detail": "src.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INTERNAL_IPS",
+        "kind": 5,
+        "importPath": "src.config.settings",
+        "description": "src.config.settings",
+        "peekOfCode": "INTERNAL_IPS = [\n    \"127.0.0.1\",\n]\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -770,7 +1276,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nREST_FRAMEWORK = {",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nSIMPLE_JWT = {",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -779,7 +1285,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nREST_FRAMEWORK = {\n    'DEFAULT_RENDERER_CLASSES': [",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/5.2/howto/static-files/\nSTATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=600),",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -788,7 +1294,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "STATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nREST_FRAMEWORK = {\n    'DEFAULT_RENDERER_CLASSES': [\n        'rest_framework.renderers.JSONRenderer',\n        'rest_framework.renderers.BrowsableAPIRenderer',\n    ],",
+        "peekOfCode": "STATIC_URL = 'static/'\n# Default primary key field type\n# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=600),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=1),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -797,7 +1303,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nREST_FRAMEWORK = {\n    'DEFAULT_RENDERER_CLASSES': [\n        'rest_framework.renderers.JSONRenderer',\n        'rest_framework.renderers.BrowsableAPIRenderer',\n    ],\n}",
+        "peekOfCode": "DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\nAUTH_USER_MODEL = 'user.User'\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=600),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=1),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,\n    \"UPDATE_LAST_LOGIN\": False,\n    \"ALGORITHM\": \"HS256\",\n    \"SIGNING_KEY\": SECRET_KEY,",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -806,7 +1312,16 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "AUTH_USER_MODEL = 'user.User'\nREST_FRAMEWORK = {\n    'DEFAULT_RENDERER_CLASSES': [\n        'rest_framework.renderers.JSONRenderer',\n        'rest_framework.renderers.BrowsableAPIRenderer',\n    ],\n}",
+        "peekOfCode": "AUTH_USER_MODEL = 'user.User'\nSIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=600),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=1),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,\n    \"UPDATE_LAST_LOGIN\": False,\n    \"ALGORITHM\": \"HS256\",\n    \"SIGNING_KEY\": SECRET_KEY,\n    \"VERIFYING_KEY\": \"\",",
+        "detail": "src.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SIMPLE_JWT",
+        "kind": 5,
+        "importPath": "src.config.settings",
+        "description": "src.config.settings",
+        "peekOfCode": "SIMPLE_JWT = {\n    \"ACCESS_TOKEN_LIFETIME\": timedelta(minutes=600),\n    \"REFRESH_TOKEN_LIFETIME\": timedelta(days=1),\n    \"ROTATE_REFRESH_TOKENS\": True,\n    \"BLACKLIST_AFTER_ROTATION\": True,\n    \"UPDATE_LAST_LOGIN\": False,\n    \"ALGORITHM\": \"HS256\",\n    \"SIGNING_KEY\": SECRET_KEY,\n    \"VERIFYING_KEY\": \"\",\n    \"AUDIENCE\": None,",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -815,7 +1330,7 @@
         "kind": 5,
         "importPath": "src.config.settings",
         "description": "src.config.settings",
-        "peekOfCode": "REST_FRAMEWORK = {\n    'DEFAULT_RENDERER_CLASSES': [\n        'rest_framework.renderers.JSONRenderer',\n        'rest_framework.renderers.BrowsableAPIRenderer',\n    ],\n}",
+        "peekOfCode": "REST_FRAMEWORK = {\n    'DEFAULT_RENDERER_CLASSES': [\n        'rest_framework.renderers.JSONRenderer',\n        # 'drf_dark_theme.renderers.StellarBrowsableAPIRenderer',\n        'rest_framework.renderers.BrowsableAPIRenderer',\n    ],\n    'DEFAULT_AUTHENTICATION_CLASSES': [\n        'rest_framework_simplejwt.authentication.JWTAuthentication',\n    ],\n    'DEFAULT_PERMISSION_CLASSES': [",
         "detail": "src.config.settings",
         "documentation": {}
     },
@@ -824,7 +1339,7 @@
         "kind": 5,
         "importPath": "src.config.urls",
         "description": "src.config.urls",
-        "peekOfCode": "router = routers.DefaultRouter()\nrouter.register(r'user', UserViewSet, basename='user')\nrouter.register(r'category', CategoryViewSet, basename='category')\nrouter.register(r'skill', SkillViewSet, basename='skill')\nrouter.register(r'order', OrderViewSet, basename='order')\nurlpatterns = [\n    path('admin/', admin.site.urls),\n    path('api/v1/', include(router.urls)),\n]",
+        "peekOfCode": "router = routers.DefaultRouter()\nrouter.register(r'category', CategoryViewSet, basename='category')\nrouter.register(r'skill', SkillViewSet, basename='skill')\nrouter.register(r'order', OrderViewSet, basename='order')\nurlpatterns = [\n    # admin\n    path('admin/', admin.site.urls),\n    # auth\n    path('api/v1/auth/', include('djoser.urls')),\n    path('api/v1/token/', CustomTokenObtainPairView.as_view(), name='token_obtain_pair'),",
         "detail": "src.config.urls",
         "documentation": {}
     },
@@ -833,7 +1348,7 @@
         "kind": 5,
         "importPath": "src.config.urls",
         "description": "src.config.urls",
-        "peekOfCode": "urlpatterns = [\n    path('admin/', admin.site.urls),\n    path('api/v1/', include(router.urls)),\n]",
+        "peekOfCode": "urlpatterns = [\n    # admin\n    path('admin/', admin.site.urls),\n    # auth\n    path('api/v1/auth/', include('djoser.urls')),\n    path('api/v1/token/', CustomTokenObtainPairView.as_view(), name='token_obtain_pair'),\n    path('api/v1/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),\n    # user\n    path('api/v1/register/', UserRegisterView.as_view(), name='user-register'),\n    # main api",
         "detail": "src.config.urls",
         "documentation": {}
     },
@@ -862,6 +1377,15 @@
         "description": "src.modules.order.migrations.0002_initial",
         "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        ('order', '0001_initial'),\n        ('skill', '0001_initial'),\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.AddField(\n            model_name='order',",
         "detail": "src.modules.order.migrations.0002_initial",
+        "documentation": {}
+    },
+    {
+        "label": "OrderAdmin",
+        "kind": 6,
+        "importPath": "src.modules.order.admin",
+        "description": "src.modules.order.admin",
+        "peekOfCode": "class OrderAdmin(ModelAdmin):\n    pass",
+        "detail": "src.modules.order.admin",
         "documentation": {}
     },
     {
@@ -905,7 +1429,7 @@
         "kind": 6,
         "importPath": "src.modules.order.views",
         "description": "src.modules.order.views",
-        "peekOfCode": "class OrderViewSet(ModelViewSet):\n    queryset = Order.objects.all()\n    serializer_class = OrderSerializer",
+        "peekOfCode": "class OrderViewSet(ModelViewSet):\n    queryset = Order.objects.all()\n    serializer_class = OrderSerializer\n    permission_classes = [IsAdminOrReadOnly,]",
         "detail": "src.modules.order.views",
         "documentation": {}
     },
@@ -919,6 +1443,24 @@
         "documentation": {}
     },
     {
+        "label": "SkillAdmin",
+        "kind": 6,
+        "importPath": "src.modules.skill.admin",
+        "description": "src.modules.skill.admin",
+        "peekOfCode": "class SkillAdmin(ModelAdmin):\n    pass\n@admin.register(Category)\nclass CategoryAdmin(ModelAdmin):\n    pass",
+        "detail": "src.modules.skill.admin",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryAdmin",
+        "kind": 6,
+        "importPath": "src.modules.skill.admin",
+        "description": "src.modules.skill.admin",
+        "peekOfCode": "class CategoryAdmin(ModelAdmin):\n    pass",
+        "detail": "src.modules.skill.admin",
+        "documentation": {}
+    },
+    {
         "label": "SkillConfig",
         "kind": 6,
         "importPath": "src.modules.skill.apps",
@@ -928,11 +1470,29 @@
         "documentation": {}
     },
     {
+        "label": "SkillFilter",
+        "kind": 6,
+        "importPath": "src.modules.skill.filters",
+        "description": "src.modules.skill.filters",
+        "peekOfCode": "class SkillFilter(django_filters.FilterSet):\n    price = django_filters.NumberFilter()\n    price_gt = django_filters.NumberFilter(field_name='price', lookup_expr='gt')\n    price_lt = django_filters.NumberFilter(field_name='price', lookup_expr='lt')\n    category__name = django_filters.CharFilter(field_name='category__name', lookup_expr='icontains')  \n    class Meta:\n        model = Skill\n        fields = ['price','category',]\nclass CategoryFilter(django_filters.FilterSet):\n    class Meta:",
+        "detail": "src.modules.skill.filters",
+        "documentation": {}
+    },
+    {
+        "label": "CategoryFilter",
+        "kind": 6,
+        "importPath": "src.modules.skill.filters",
+        "description": "src.modules.skill.filters",
+        "peekOfCode": "class CategoryFilter(django_filters.FilterSet):\n    class Meta:\n        model = Category\n        fields = ['name', 'description',]",
+        "detail": "src.modules.skill.filters",
+        "documentation": {}
+    },
+    {
         "label": "Category",
         "kind": 6,
         "importPath": "src.modules.skill.models",
         "description": "src.modules.skill.models",
-        "peekOfCode": "class Category(models.Model):\n    name = models.CharField(max_length=50, unique=False, verbose_name = \"Name\", null=False, blank=False)\n    description = models.CharField(max_length=400 ,unique=False, verbose_name=\"Description\", blank=True)\nclass Skill(models.Model):\n    name = models.CharField(max_length=50, unique=False, verbose_name = \"Name\", null=False, blank=False)\n    description = models.CharField(max_length=400 ,unique=False, verbose_name=\"Description\", blank=True)\n    price = models.FloatField(null=False, blank=False, default=0.0, verbose_name=\"Price\")\n    category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True)",
+        "peekOfCode": "class Category(models.Model):\n    name = models.CharField(max_length=50, unique=False, verbose_name = \"Name\", null=False, blank=False)\n    description = models.CharField(max_length=400 ,unique=False, verbose_name=\"Description\", blank=True)\n    def __str__(self) -> str:\n        return self.name\nclass Skill(models.Model):\n    name = models.CharField(max_length=50, unique=False, verbose_name = \"Name\", null=False, blank=False)\n    description = models.CharField(max_length=400 ,unique=False, verbose_name=\"Description\", blank=True)\n    price = models.FloatField(null=False, blank=False, default=0.0, verbose_name=\"Price\")\n    category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True)",
         "detail": "src.modules.skill.models",
         "documentation": {}
     },
@@ -941,8 +1501,17 @@
         "kind": 6,
         "importPath": "src.modules.skill.models",
         "description": "src.modules.skill.models",
-        "peekOfCode": "class Skill(models.Model):\n    name = models.CharField(max_length=50, unique=False, verbose_name = \"Name\", null=False, blank=False)\n    description = models.CharField(max_length=400 ,unique=False, verbose_name=\"Description\", blank=True)\n    price = models.FloatField(null=False, blank=False, default=0.0, verbose_name=\"Price\")\n    category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True)",
+        "peekOfCode": "class Skill(models.Model):\n    name = models.CharField(max_length=50, unique=False, verbose_name = \"Name\", null=False, blank=False)\n    description = models.CharField(max_length=400 ,unique=False, verbose_name=\"Description\", blank=True)\n    price = models.FloatField(null=False, blank=False, default=0.0, verbose_name=\"Price\")\n    category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True)\n    def __str__(self) -> str:\n        return self.name",
         "detail": "src.modules.skill.models",
+        "documentation": {}
+    },
+    {
+        "label": "IsAdminOrReadOnly",
+        "kind": 6,
+        "importPath": "src.modules.skill.permission",
+        "description": "src.modules.skill.permission",
+        "peekOfCode": "class IsAdminOrReadOnly(permissions.BasePermission):\n    def has_permission(self, request, view):\n        if request.method in permissions.SAFE_METHODS:\n            return True\n        return bool(request.user and request.user.is_staff)",
+        "detail": "src.modules.skill.permission",
         "documentation": {}
     },
     {
@@ -950,7 +1519,7 @@
         "kind": 6,
         "importPath": "src.modules.skill.serializer",
         "description": "src.modules.skill.serializer",
-        "peekOfCode": "class SkillSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Skill\n        managed = True\n        verbose_name = 'Skill'\n        verbose_name_plural = 'Skills'\n        fields = ['name','description','category','price']\nclass CategorySerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Category",
+        "peekOfCode": "class SkillSerializer(serializers.ModelSerializer):\n    category_name = serializers.CharField(source='category.name', read_only=True)\n    class Meta:\n        model = Skill\n        managed = True\n        verbose_name = 'Skill'\n        verbose_name_plural = 'Skills'\n        fields = ['id', 'name', 'price', 'category_name']\n        depth = 0\nclass CategorySerializer(serializers.ModelSerializer):",
         "detail": "src.modules.skill.serializer",
         "documentation": {}
     },
@@ -968,7 +1537,7 @@
         "kind": 6,
         "importPath": "src.modules.skill.views",
         "description": "src.modules.skill.views",
-        "peekOfCode": "class SkillViewSet(ModelViewSet):\n    queryset = Skill.objects.all()\n    serializer_class = SkillSerializer\nclass CategoryViewSet(ModelViewSet):\n    queryset = Category.objects.all()\n    serializer_class = CategorySerializer",
+        "peekOfCode": "class SkillViewSet(ModelViewSet):\n    queryset = Skill.objects.all()\n    serializer_class = SkillSerializer\n    permission_classes = [IsAdminOrReadOnly,]\n    filter_backends = [DjangoFilterBackend, SearchFilter, OrderingFilter]\n    filterset_class = SkillFilter\n    search_fields = ['name', 'description']\n    ordering_fields = ['price', 'name']\nclass CategoryViewSet(ModelViewSet):\n    queryset = Category.objects.all()",
         "detail": "src.modules.skill.views",
         "documentation": {}
     },
@@ -977,7 +1546,7 @@
         "kind": 6,
         "importPath": "src.modules.skill.views",
         "description": "src.modules.skill.views",
-        "peekOfCode": "class CategoryViewSet(ModelViewSet):\n    queryset = Category.objects.all()\n    serializer_class = CategorySerializer",
+        "peekOfCode": "class CategoryViewSet(ModelViewSet):\n    queryset = Category.objects.all()\n    serializer_class = CategorySerializer\n    permission_classes = [IsAdminOrReadOnly,]\n    filter_backends = [DjangoFilterBackend, SearchFilter, OrderingFilter]\n    filterset_fields = ['name','description',]\n    search_fields = ['name', 'description',]\n    ordering_fields = ['name']",
         "detail": "src.modules.skill.views",
         "documentation": {}
     },
@@ -1000,6 +1569,15 @@
         "documentation": {}
     },
     {
+        "label": "UserNotFound",
+        "kind": 6,
+        "importPath": "src.modules.user.exception",
+        "description": "src.modules.user.exception",
+        "peekOfCode": "class UserNotFound(APIException):\n    status_code = status.HTTP_404_NOT_FOUND\n    default_detail = 'Користувача не знайдено.'\n    default_code = 'user_not_found'",
+        "detail": "src.modules.user.exception",
+        "documentation": {}
+    },
+    {
         "label": "UserManager",
         "kind": 6,
         "importPath": "src.modules.user.models",
@@ -1018,21 +1596,120 @@
         "documentation": {}
     },
     {
-        "label": "UserSerializer",
+        "label": "UserRepository",
+        "kind": 6,
+        "importPath": "src.modules.user.repository",
+        "description": "src.modules.user.repository",
+        "peekOfCode": "class UserRepository(BaseRepository):\n    def __init__(self, model: User):\n        super().__init__(model)\n        self.model: User = model #type: ignore\n    def get_user_by_username(self, username: str, exception:bool = True) -> Optional[User]:\n        try:\n            return User.objects.get(username=username)\n        except User.DoesNotExist:\n            if not exception:\n                return None",
+        "detail": "src.modules.user.repository",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegisterSerializer",
         "kind": 6,
         "importPath": "src.modules.user.serializer",
         "description": "src.modules.user.serializer",
-        "peekOfCode": "class UserSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = User\n        managed = True\n        verbose_name = 'User'\n        verbose_name_plural = 'Users'\n        fields = '__all__'",
+        "peekOfCode": "class UserRegisterSerializer(BaseSerializer, serializers.ModelSerializer):\n    class Meta:\n        model = User\n        fields = ['email','username', 'password']\n        extra_kwargs = {'password': {'write_only': True}}\n    def create(self, validated_data):\n        return self.service_class().create(**validated_data)\nclass UserProfileSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = User",
         "detail": "src.modules.user.serializer",
         "documentation": {}
     },
     {
-        "label": "UserViewSet",
+        "label": "UserProfileSerializer",
+        "kind": 6,
+        "importPath": "src.modules.user.serializer",
+        "description": "src.modules.user.serializer",
+        "peekOfCode": "class UserProfileSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = User\n        fields = ['username', 'balance', 'skills']",
+        "detail": "src.modules.user.serializer",
+        "documentation": {}
+    },
+    {
+        "label": "UserService",
+        "kind": 6,
+        "importPath": "src.modules.user.service",
+        "description": "src.modules.user.service",
+        "peekOfCode": "class UserService(BaseService):\n    def __init__(self, repository: UserRepository):\n        super().__init__(repository)\n        self.reposiroty: UserRepository = repository\n    def get_user_by_username(self, username: str) -> Optional[User]:\n        return self.reposiroty.get_user_by_username(username)",
+        "detail": "src.modules.user.service",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegisterView",
         "kind": 6,
         "importPath": "src.modules.user.views",
         "description": "src.modules.user.views",
-        "peekOfCode": "class UserViewSet(ModelViewSet):\n    queryset = User.objects.all()\n    serializer_class = UserSerializer",
+        "peekOfCode": "class UserRegisterView(BaseView, generics.CreateAPIView):\n    repository_class = UserRepository\n    service_class = UserService\n    model_class = User\n    queryset = User.objects.all()\n    serializer_class = UserRegisterSerializer\n    permission_classes = [AllowAny,]\nclass CustomTokenObtainPairView(BaseView[UserService], TokenObtainPairView):\n    repository_class = UserRepository\n    service_class = UserService",
         "detail": "src.modules.user.views",
+        "documentation": {}
+    },
+    {
+        "label": "CustomTokenObtainPairView",
+        "kind": 6,
+        "importPath": "src.modules.user.views",
+        "description": "src.modules.user.views",
+        "peekOfCode": "class CustomTokenObtainPairView(BaseView[UserService], TokenObtainPairView):\n    repository_class = UserRepository\n    service_class = UserService\n    model_class = User\n    serializer_class = TokenObtainPairSerializer\n    permission_classes = [AllowAny,]\n    def post(self, request, *args, **kwargs):\n        try:\n            response = super().post(request, *args, **kwargs)\n        except TokenError as e:",
+        "detail": "src.modules.user.views",
+        "documentation": {}
+    },
+    {
+        "label": "BaseRepository",
+        "kind": 6,
+        "importPath": "src.utils.base_repository",
+        "description": "src.utils.base_repository",
+        "peekOfCode": "class BaseRepository:\n    def __init__(self, model: models.Model):\n        self.model = model\n    def get_all(self):\n        return self.model.objects.all()\n    def get_by_id(self, obj_id):\n        try:\n            return self.model.objects.get(id=obj_id)\n        except ObjectDoesNotExist:\n            return None",
+        "detail": "src.utils.base_repository",
+        "documentation": {}
+    },
+    {
+        "label": "BaseSerializer",
+        "kind": 6,
+        "importPath": "src.utils.base_serializer",
+        "description": "src.utils.base_serializer",
+        "peekOfCode": "class BaseSerializer(serializers.ModelSerializer):\n    def __init__(self, instance=None, data=..., **kwargs):\n        super().__init__(instance, data, **kwargs) #type: ignore\n        self.service_class = self.context[\"service\"]",
+        "detail": "src.utils.base_serializer",
+        "documentation": {}
+    },
+    {
+        "label": "BaseService",
+        "kind": 6,
+        "importPath": "src.utils.base_service",
+        "description": "src.utils.base_service",
+        "peekOfCode": "class BaseService:\n    def __init__(self, repository: BaseRepository):\n        self.reposiroty: BaseRepository = repository",
+        "detail": "src.utils.base_service",
+        "documentation": {}
+    },
+    {
+        "label": "BaseView",
+        "kind": 6,
+        "importPath": "src.utils.base_view",
+        "description": "src.utils.base_view",
+        "peekOfCode": "class BaseView(Generic[ServiceType], GenericAPIView):\n    service_class: Optional[Type[ServiceType]] = None\n    repository_class = None\n    model_class = None\n    def get_service(self) -> ServiceType:\n        if not self.service_class or not self.repository_class or not self.model_class:\n            raise NotImplementedError(\"mandatory parameters(service_class, repository_class, model_class)\")\n        return self.service_class(self.repository_class(self.model_class)) #type: ignore\n    def get_serializer_context(self):\n        context = self.get_serializer_context()",
+        "detail": "src.utils.base_view",
+        "documentation": {}
+    },
+    {
+        "label": "ServiceType",
+        "kind": 5,
+        "importPath": "src.utils.base_view",
+        "description": "src.utils.base_view",
+        "peekOfCode": "ServiceType = TypeVar(\"ServiceType\")\nRepoType = TypeVar(\"RepoType\")\nModelType = TypeVar(\"ModelType\")\nclass BaseView(Generic[ServiceType], GenericAPIView):\n    service_class: Optional[Type[ServiceType]] = None\n    repository_class = None\n    model_class = None\n    def get_service(self) -> ServiceType:\n        if not self.service_class or not self.repository_class or not self.model_class:\n            raise NotImplementedError(\"mandatory parameters(service_class, repository_class, model_class)\")",
+        "detail": "src.utils.base_view",
+        "documentation": {}
+    },
+    {
+        "label": "RepoType",
+        "kind": 5,
+        "importPath": "src.utils.base_view",
+        "description": "src.utils.base_view",
+        "peekOfCode": "RepoType = TypeVar(\"RepoType\")\nModelType = TypeVar(\"ModelType\")\nclass BaseView(Generic[ServiceType], GenericAPIView):\n    service_class: Optional[Type[ServiceType]] = None\n    repository_class = None\n    model_class = None\n    def get_service(self) -> ServiceType:\n        if not self.service_class or not self.repository_class or not self.model_class:\n            raise NotImplementedError(\"mandatory parameters(service_class, repository_class, model_class)\")\n        return self.service_class(self.repository_class(self.model_class)) #type: ignore",
+        "detail": "src.utils.base_view",
+        "documentation": {}
+    },
+    {
+        "label": "ModelType",
+        "kind": 5,
+        "importPath": "src.utils.base_view",
+        "description": "src.utils.base_view",
+        "peekOfCode": "ModelType = TypeVar(\"ModelType\")\nclass BaseView(Generic[ServiceType], GenericAPIView):\n    service_class: Optional[Type[ServiceType]] = None\n    repository_class = None\n    model_class = None\n    def get_service(self) -> ServiceType:\n        if not self.service_class or not self.repository_class or not self.model_class:\n            raise NotImplementedError(\"mandatory parameters(service_class, repository_class, model_class)\")\n        return self.service_class(self.repository_class(self.model_class)) #type: ignore\n    def get_serializer_context(self):",
+        "detail": "src.utils.base_view",
         "documentation": {}
     },
     {
