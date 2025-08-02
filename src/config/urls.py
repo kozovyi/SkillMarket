@@ -21,6 +21,7 @@ from rest_framework import routers
 from debug_toolbar.toolbar import debug_toolbar_urls
 from django.conf import settings
 
+
 from modules.user.views import UserRegisterView
 from modules.skill.views import CategoryViewSet, SkillViewSet
 from modules.order.views import OrderViewSet

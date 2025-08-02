@@ -1,13 +1,14 @@
 from django.shortcuts import render
-from rest_framework.viewsets import ModelViewSet
-from rest_framework.permissions import IsAuthenticated, IsAdminUser
 from django_filters.rest_framework import DjangoFilterBackend
-from rest_framework.filters import SearchFilter, OrderingFilter
+from rest_framework.filters import OrderingFilter, SearchFilter
+from rest_framework.permissions import IsAdminUser, IsAuthenticated
+from rest_framework.viewsets import ModelViewSet
 
-from modules.skill.models import Skill, Category
-from modules.skill.serializer import SkillSerializer, CategorySerializer
-from modules.skill.permission import IsAdminOrReadOnly
 from modules.skill.filters import SkillFilter
+from modules.skill.models import Category, Skill
+from modules.skill.permission import IsAdminOrReadOnly
+from modules.skill.serializer import CategorySerializer, SkillSerializer
+
 
 # Create your views here.
 class SkillViewSet(ModelViewSet):

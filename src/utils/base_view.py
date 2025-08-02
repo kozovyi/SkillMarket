@@ -17,6 +17,6 @@ class BaseView(Generic[ServiceType], GenericAPIView):
         return self.service_class(self.repository_class(self.model_class)) #type: ignore
     
     def get_serializer_context(self):
-        context = self.get_serializer_context()
+        context = super().get_serializer_context()
         context['service'] = self.get_service()
         return context

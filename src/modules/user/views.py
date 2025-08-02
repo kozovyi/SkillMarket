@@ -26,6 +26,7 @@ class UserRegisterView(BaseView, generics.CreateAPIView):
     queryset = User.objects.all()
     serializer_class = UserRegisterSerializer
     permission_classes = [AllowAny,]
+    http_method_names = ['post']
     
  
 class CustomTokenObtainPairView(BaseView[UserService], TokenObtainPairView):
@@ -42,12 +43,11 @@ class CustomTokenObtainPairView(BaseView[UserService], TokenObtainPairView):
         except TokenError as e:
             raise InvalidToken(e.args[0])
         
-        username = request.data.get('username') #type: ignore
-        if username:
-            service = self.get_service()
-            if user := service.get_user_by_username(username=username):
-                serialized_user = UserProfileSerializer(user)
-                if response.data is not None:
+        if response.data is not None:
+            username = request.data.get('username') #type: ignore
+            if username:
+                if user := self.get_service().get_user_by_username(username):
+                    serialized_user = UserProfileSerializer(user)
                     response.data['user'] = serialized_user.data
 
         return response

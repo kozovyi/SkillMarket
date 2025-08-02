@@ -12,7 +12,8 @@ class UserRegisterSerializer(BaseSerializer, serializers.ModelSerializer):
         extra_kwargs = {'password': {'write_only': True}}
 
     def create(self, validated_data):
-        return self.service_class().create(**validated_data)
+        if self.service_class:
+            return self.service_class.create(**validated_data)
 
 
 class UserProfileSerializer(serializers.ModelSerializer):

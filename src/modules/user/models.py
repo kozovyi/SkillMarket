@@ -36,5 +36,13 @@ class UserManager(BaseUserManager):
 class User(AbstractUser):
     balance = models.FloatField(verbose_name="User balance", default=0.0, blank=False, null=False)
     skills = models.ManyToManyField('skill.Skill', blank=True, related_name="users")
+    is_active = models.BooleanField(
+        _("active"),
+        default=False,
+        help_text=_(
+            "Designates whether this user should be treated as active. "
+            "Unselect this instead of deleting accounts."
+        ),
+    )
 
     objects = UserManager() # type: ignore
