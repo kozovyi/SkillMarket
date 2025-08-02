@@ -10,30 +10,20 @@ from typing import cast
 
 from modules.user.serializer import UserRegisterSerializer
 from modules.user.models import User
-from modules.user.service import UserService
 from modules.user.serializer import UserProfileSerializer
-from modules.user.repository import UserRepository
-from utils.base_view import BaseView
+from modules.user.service import UserService
 
 
 # Create your views here.
 
-class UserRegisterView(BaseView, generics.CreateAPIView):
-    repository_class = UserRepository
-    service_class = UserService
-    model_class = User
-
+class UserRegisterView(generics.CreateAPIView):
     queryset = User.objects.all()
     serializer_class = UserRegisterSerializer
     permission_classes = [AllowAny,]
     http_method_names = ['post']
     
  
-class CustomTokenObtainPairView(BaseView[UserService], TokenObtainPairView):
-    repository_class = UserRepository
-    service_class = UserService
-    model_class = User
-
+class CustomTokenObtainPairView(TokenObtainPairView):
     serializer_class = TokenObtainPairSerializer
     permission_classes = [AllowAny,]
 
@@ -46,7 +36,7 @@ class CustomTokenObtainPairView(BaseView[UserService], TokenObtainPairView):
         if response.data is not None:
             username = request.data.get('username') #type: ignore
             if username:
-                if user := self.get_service().get_user_by_username(username):
+                if user := UserService.get_user_by_username(username):
                     serialized_user = UserProfileSerializer(user)
                     response.data['user'] = serialized_user.data
 

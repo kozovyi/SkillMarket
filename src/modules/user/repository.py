@@ -1,24 +1,23 @@
 from typing import Optional
-from django.db import models
+from django.contrib.auth import get_user_model
 
-from modules.user.models import User
 from modules.user.exception import UserNotFound
-from utils.base_repository import BaseRepository
-from modules.user.models import User
+from utils.base_repository import BaseRepositoryCreate
+from utils.base_repository import BaseRepositoryCreate
 
-class UserRepository(BaseRepository):
+class UserRepository(BaseRepositoryCreate):
 
-    def __init__(self, model: User):
-        super().__init__(model)
-        self.model: User = model #type: ignore
-    
-    def get_user_by_username(self, username: str, exception:bool = True) -> Optional[User]:
+    user_model = get_user_model()
+
+    @classmethod
+    def get_user_by_username(cls, username: str, raise_exception:bool = True):
         try:
-            return User.objects.get(username=username)
-        except User.DoesNotExist:
-            if not exception:
+            return cls.user_model.objects.get(username=username)
+        except  cls.user_model.DoesNotExist:
+            if not raise_exception:
                 return None
             raise UserNotFound
-                               
-    def create(self, **kwargs):
-        return self.model.objects.create_user(**kwargs) 
+    
+    @classmethod                     
+    def create(cls, raise_exception = False, **kwargs):
+        return  cls.user_model.objects.create_user(**kwargs) 

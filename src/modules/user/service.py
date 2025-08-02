@@ -1,15 +1,15 @@
 from typing import Optional
 
+from utils.base_service import BaseServiceCreate
 from modules.user.repository import UserRepository
 from modules.user.models import User
-from utils.base_service import BaseService
 
-class UserService(BaseService):
+class UserService(BaseServiceCreate):
     
-    def __init__(self, repository: UserRepository):
-        super().__init__(repository)
-        self.reposiroty: UserRepository = repository
-    
-    def get_user_by_username(self, username: str) -> Optional[User]:
-        return self.reposiroty.get_user_by_username(username)
+    @classmethod
+    def get_user_by_username(cls, username: str, raise_exception = False) -> Optional[User]:
+        return UserRepository.get_user_by_username(username, raise_exception) #type: ignore
         
+    @classmethod
+    def create(cls, raise_exception = False, **kwargs):
+        return UserRepository.create(raise_exception, **kwargs)

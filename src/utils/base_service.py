@@ -1,8 +1,7 @@
-from utils.base_repository import BaseRepository
+from abc import ABC, abstractmethod
 
-class BaseService:
-    def __init__(self, repository: BaseRepository):
-        self.reposiroty: BaseRepository = repository
+class BaseServiceCreate(ABC):
 
+    @abstractmethod
     def create(self, **data):
-        return self.reposiroty.create(**data)
+        pass
