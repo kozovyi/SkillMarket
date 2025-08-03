@@ -25,6 +25,16 @@
           ".venv/Scripts/activate;cd src; cls;"
         ],
         "focus": false
+      },
+      {
+        "name": "celery",
+        "autoExecuteCommands": true,
+        "icon": "list-ordered",
+        "color": "terminal.ansiBrightMagenta",
+        "commands": [
+          ".venv/Scripts/activate;cd src; cls;celery -A config worker --loglevel=info --pool=solo"
+        ],
+        "focus": false
       }
     ]
   }

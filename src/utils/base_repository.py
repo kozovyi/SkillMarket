@@ -1,62 +1,43 @@
-from django.db import models
-from django.core.exceptions import ObjectDoesNotExist
 from abc import ABC, abstractmethod
+from typing import List, Optional, Any, Generic, TypeVar
+from typing import Type
+from django.db import models
 
-class BaseRepositoryGet(ABC):
-   
-    @abstractmethod
-    def get_all(self, raise_exception = False):
-        pass
+ModelType = TypeVar('ModelType', bound=models.Model)
+
+class BaseRepository(ABC, Generic[ModelType]):
+    model: Type[ModelType]
     
-    @abstractmethod
-    def get_by_id(self, obj_id, raise_exception = False):
-        pass
-
-
-class BaseRepositoryCreate(ABC):
+    @classmethod
+    def get_all(cls) -> List[ModelType]:
+        return list(cls.model.objects.all())
     
-    @abstractmethod
-    def create(self, raise_exception = False, **kwargs):
-        pass
-
-
-class BaseRepositoryUpdate(ABC):
-
-    @abstractmethod
-    def update(self, obj_id, raise_exception = False, **kwargs):
-        pass
-
-
-class BaseRepositoryDelete(ABC):
-
-    @abstractmethod
-    def delete(self, obj_id, raise_exception = False):
-        pass
-
-    # def get_all(self):
-    #     return self.model.objects.all()
-
-    # def get_by_id(self, obj_id):
-    #     try:
-    #         return self.model.objects.get(id=obj_id)
-    #     except ObjectDoesNotExist:
-    #         return None
+    @classmethod
+    def get_by_id(cls, obj_id: int, raise_exception: bool = True) -> Optional[ModelType]:
+        try:
+            return cls.model.objects.get(id=obj_id)
+        except cls.model.DoesNotExist:
+            if raise_exception:
+                raise
+            return None
     
-    # def create(self, **kwargs):
-    #     return self.model.objects.create(**kwargs)
-
-    # def update(self, obj_id, **kwargs):
-    #     obj = self.get_by_id(obj_id)
-    #     if obj:
-    #         for key, value in kwargs.items():
-    #             setattr(obj, key, value)
-    #         obj.save()
-    #         return obj
-    #     return None
-
-    # def delete(self, obj_id):
-    #     obj = self.get_by_id(obj_id)
-    #     if obj:
-    #         obj.delete()
-    #         return True
-    #     return False
+    @classmethod
+    def create(cls, **kwargs) -> ModelType:
+        return cls.model.objects.create(**kwargs)
+    
+    @classmethod
+    def update(cls, obj_id: int, **kwargs) -> Optional[ModelType]:
+        obj = cls.get_by_id(obj_id)
+        if obj:
+            for key, value in kwargs.items():
+                setattr(obj, key, value)
+            obj.save()
+        return obj
+    
+    @classmethod
+    def delete(cls, obj_id: int) -> bool:
+        obj = cls.get_by_id(obj_id, raise_exception=False)
+        if obj:
+            obj.delete()
+            return True
+        return False
